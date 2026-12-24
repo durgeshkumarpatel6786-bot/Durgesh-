@@ -1,0 +1,10 @@
+{
+  "name": "Fix My Speaker",
+  "description": "Free online speaker water eject, dust cleaner, stereo test, frequency tone generator, bass check, microphone test, and expert audio troubleshooting guides.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
