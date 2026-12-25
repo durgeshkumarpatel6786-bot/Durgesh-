@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://speakerdustcleaner.in/sitemap.xml
+Sitemap: https://phonespeakercleaner.in/sitemap.xml
