@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fixmyspeaker.example.com/sitemap.xml
+Sitemap: https://speakerdustcleaner.in/sitemap.xml
