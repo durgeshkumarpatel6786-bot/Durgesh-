@@ -270,13 +270,13 @@ export function getPageMeta(route: RoutePath): { title: string; description: str
   switch (route.page) {
     case 'home':
       return {
-        title: 'Fix My Speaker — Water Eject, Dust Cleaner & Audio Test Tools',
+        title: 'Phone Speaker Cleaner — Fix My Speaker & Water Eject',
         description:
-          'Fix muffled phone speakers with 165 Hz water eject sounds, dust cleaning sweeps, stereo L/R test, tone generator, bass check, and practical repair guides.',
+          'Remove water and dust from phone speakers with calibrated 165 Hz water eject sounds, tone generator, stereo test, and practical troubleshooting guides.',
       };
     case 'tools':
       return {
-        title: 'All Speaker Tools — Fix My Speaker',
+        title: 'All Speaker Tools — Phone Speaker Cleaner',
         description:
           'Explore 9 free browser-based speaker utilities: water eject, dust cleaner, stereo test, frequency tone generator, bass test, headphone check, and microphone tester.',
       };
@@ -286,21 +286,26 @@ export function getPageMeta(route: RoutePath): { title: string; description: str
         .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
         .join(' ');
       return {
-        title: `${label} — Fix My Speaker`,
-        description: `Run the free browser-based ${label.toLowerCase()} tool on Fix My Speaker with real-time waveform feedback and safe volume guidance.`,
+        title: `${label} — Phone Speaker Cleaner`,
+        description: `Run the free browser-based ${label.toLowerCase()} tool on Phone Speaker Cleaner (Fix My Speaker) with real-time waveform feedback and safe volume guidance.`,
       };
     }
     case 'guides':
       return {
-        title: 'Audio & Water Damage Troubleshooting Guides — Fix My Speaker',
+        title: 'Audio & Water Damage Guides — Phone Speaker Cleaner',
         description:
           'Original, practical guides covering water ejection physics, emergency drying steps, dust cleaning, diagnosing blown speakers, and laptop care.',
       };
-    case 'guide':
+    case 'guide': {
+      const label = route.slug
+        .split('-')
+        .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+        .join(' ');
       return {
-        title: 'Troubleshooting Guide — Fix My Speaker',
-        description: 'Step-by-step speaker care and acoustic cleaning guide from the Fix My Speaker editorial team.',
+        title: `${label} — Phone Speaker Cleaner`,
+        description: `Step-by-step guide: ${label.toLowerCase()}. Practical speaker care and acoustic cleaning tips from Phone Speaker Cleaner.`,
       };
+    }
     case 'faq':
       return {
         title: 'Frequently Asked Questions — Fix My Speaker',
