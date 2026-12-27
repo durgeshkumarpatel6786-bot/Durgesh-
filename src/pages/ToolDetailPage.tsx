@@ -150,6 +150,74 @@ export const ToolDetailPage: React.FC<ToolDetailPageProps> = ({
         </section>
       </div>
 
+      {/* Rich Acoustic Science & Diagnostic Value Section */}
+      <section className="mt-12 p-6 sm:p-8 rounded-2xl bg-white dark:bg-[#0F172A] border border-slate-200 dark:border-slate-800 space-y-5">
+        <div>
+          <p className="text-xs font-medium text-[#0B57D0] dark:text-[#60A5FA] mb-1.5">
+            How it works · Acoustic principles
+          </p>
+          <h2 className="font-display text-xl sm:text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
+            {tool.scienceTitle}
+          </h2>
+        </div>
+        <div className="space-y-4 text-[15px] leading-[1.75] text-slate-700 dark:text-slate-300">
+          {tool.scienceParagraphs.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+        </div>
+      </section>
+
+      {/* Diagnostic Symptom Matrix */}
+      <section className="mt-10">
+        <h2 className="font-display text-xl sm:text-2xl font-bold tracking-tight text-slate-900 dark:text-white mb-4">
+          What your test results mean
+        </h2>
+        <div className="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#0F172A]">
+          <table className="w-full text-left text-sm">
+            <thead className="border-b border-slate-200 dark:border-slate-800 text-xs text-slate-500 dark:text-slate-400 bg-slate-50/70 dark:bg-slate-900/50">
+              <tr>
+                <th className="py-3.5 px-4 font-semibold">Observed Symptom</th>
+                <th className="py-3.5 px-4 font-semibold">Likely Cause</th>
+                <th className="py-3.5 px-4 font-semibold">Recommended Action</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
+              {tool.diagnostics.map((row) => (
+                <tr key={row.symptom} className="align-top">
+                  <td className="py-3.5 px-4 font-medium text-slate-900 dark:text-white">
+                    {row.symptom}
+                  </td>
+                  <td className="py-3.5 px-4 text-slate-600 dark:text-slate-300">{row.cause}</td>
+                  <td className="py-3.5 px-4 text-slate-700 dark:text-slate-200">{row.action}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      {/* Tool-Specific Questions */}
+      <section className="mt-10">
+        <h2 className="font-display text-xl sm:text-2xl font-bold tracking-tight text-slate-900 dark:text-white mb-4">
+          Common questions about {tool.shortName}
+        </h2>
+        <div className="space-y-3">
+          {tool.faqs.map((item) => (
+            <div
+              key={item.question}
+              className="p-5 rounded-2xl bg-white dark:bg-[#0F172A] border border-slate-200 dark:border-slate-800"
+            >
+              <h3 className="font-display text-base font-semibold text-slate-900 dark:text-white">
+                {item.question}
+              </h3>
+              <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300 mt-2">
+                {item.answer}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+
       {/* Continue checking with related tools */}
       <section className="mt-14 pt-10 border-t border-slate-200 dark:border-slate-800">
         <h2 className="font-display text-xl font-bold text-slate-900 dark:text-white mb-5">

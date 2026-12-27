@@ -262,4 +262,165 @@ export const GUIDES: GuideArticle[] = [
       },
     ],
   },
+  {
+    slug: 'speaker-mesh-vs-microphone-hole-cleaning',
+    title: 'Speaker Grille vs. Microphone Pinhole: How to Clean Both Without Breaking Seals',
+    excerpt:
+      'Many people accidentally poke needles into bottom microphone pinholes thinking they are clearing dust. Learn how to tell every port apart and clean safely.',
+    category: 'Maintenance',
+    readTime: '6 min read',
+    publishedDate: 'December 21, 2026',
+    author: 'Fix My Speaker Editorial Team',
+    image: '/src/assets/images/guide_dust_cleaning_1798127238650.jpg',
+    relatedToolSlug: 'mic-test',
+    keyTakeaway:
+      'Bottom edges contain both speaker slots and tiny sealed microphone pinholes. Acoustic tones clear speaker grilles, while microphones need gentle downward tapping and open airflow—never metal pins.',
+    sections: [
+      {
+        heading: 'Identifying Ports Along the Bottom Edge of Your Phone',
+        paragraphs: [
+          'Look closely beside the USB-C or Lightning charging port on modern phones. On most devices, a row of four to six openings serves as the loudspeaker grille, while one isolated circular pinhole sits nearby—often mistakenly confused with the SIM eject hole or a secondary speaker vent.',
+          'Inside that tiny microphone pinhole sits a sensitive MEMS diaphragm recessed behind an angled acoustic tunnel. While the opening appears empty under casual inspection, inserting a needle or paperclip easily punctures the internal environmental seal or tears the silicon sensor.',
+        ],
+      },
+      {
+        heading: 'How to Clean Each Opening Safely',
+        paragraphs: [
+          'Separating speaker cleaning from microphone care prevents permanent call-quality loss:',
+        ],
+        bullets: [
+          'Multi-hole speaker grilles: Run a 45-second Dust Cleaner sweep pointing downward, then brush lightly across the outside surface with a dry, soft-bristle brush.',
+          'Earpiece slits along the top bezel: Sweep with low-tack painter tape pressed flat and lifted straight upward so compacted skin oils release cleanly.',
+          'Tiny circular microphone pinholes: Never use pins, compressed air, or liquid cleaner. Tap gently downward over a tissue and run the Microphone Input Tester to confirm clean speech levels.',
+        ],
+      },
+      {
+        heading: 'Testing Voice Clarity After Drying or Brushing',
+        paragraphs: [
+          'Once the outside frame looks spotless, record a 5-second voice check inside our Microphone Input Tester. Listen closely for crisp consonants and steady background silence before jumping on important phone calls.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'monsoon-humidity-and-saltwater-speaker-rescue',
+    title: 'Monsoon Rain, Pool Chlorine, and Saltwater Spills: Complete Speaker Survival Guide',
+    excerpt:
+      'Fresh rainwater evaporates cleanly after acoustic ejection, whereas salty ocean water and sugary drinks corrode contacts rapidly. Know exactly how to respond to every liquid.',
+    category: 'Emergency Care',
+    readTime: '7 min read',
+    publishedDate: 'December 23, 2026',
+    author: 'Fix My Speaker Editorial Team',
+    image: '/src/assets/images/guide_water_rescue_1798127234690.jpg',
+    relatedToolSlug: 'water-eject',
+    keyTakeaway:
+      'Rainwater and clean splashes respond immediately to 165 Hz water ejection, while saltwater, chlorinated pools, and sweet beverages require thorough clean-air drying and technician inspection.',
+    sections: [
+      {
+        heading: 'Not All Liquids Behave the Same Inside a Speaker Grille',
+        paragraphs: [
+          'During heavy monsoon commutes or sudden rainstorms, cool rainwater settles primarily across outer grille pores and microphone bezels. Because rainwater leaves minimal dissolved residue, running two focused Water Eject cycles with the speaker angled downward clears muffling reliably within minutes.',
+          'Saltwater, swimming pool water, tea, and carbonated sodas behave very differently. As moisture dries, dissolved minerals, sugar crystals, and chlorine salts precipitate directly onto copper voice-coil leads and hydrophobic mesh surfaces—accelerating green oxidation even days after the splash.',
+        ],
+      },
+      {
+        heading: 'Immediate Action Plan by Liquid Type',
+        paragraphs: [
+          'Match your response to what contacted the device:',
+        ],
+        bullets: [
+          'Clean rainwater or tap splash: Blot dry, remove the protective case, run Standard 165 Hz followed by Pulse Burst, and allow 30 minutes of airflow before charging.',
+          'Pool chlorine or mild sweat: Dab the grille gently with a barely damp distilled-water microfiber cloth (never run under a faucet), wipe dry immediately, and eject surface moisture with Gentle mode.',
+          'Ocean saltwater, milk, coffee, or juice: Power the device down completely, wipe external edges dry, skip high-heat drying or rice, and bring it to a service center for safe isopropyl ultrasonic cleaning.',
+        ],
+      },
+      {
+        heading: 'Preventing Humidity Buildup in Pocket Cases',
+        paragraphs: [
+          'Tight silicone phone cases trap rain mist against side rails and bottom grilles for hours after you step indoors. Make it a habit to pop off your case for ten minutes after walking through rain so air circulates freely around every acoustic opening.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'bluetooth-earbuds-one-side-quieter-fix',
+    title: 'One Earbud or AirPod Quieter Than the Other? Cleaning, Balance & Driver Checks',
+    excerpt:
+      'Before replacing wireless earbuds under warranty, walk through these exact mesh cleaning steps, OS accessibility checks, and channel sweeps to fix lopsided audio.',
+    category: 'Diagnostics',
+    readTime: '6 min read',
+    publishedDate: 'December 25, 2026',
+    author: 'Fix My Speaker Editorial Team',
+    image: '/src/assets/images/guide_studio_audio_1798127236136.jpg',
+    relatedToolSlug: 'headphone-test',
+    keyTakeaway:
+      'Over 80% of one-sided quiet earbud complaints trace back to blocked nozzle mesh or accidental phone balance drift rather than a dead driver.',
+    sections: [
+      {
+        heading: 'Check Software Balance Before Touching Hardware',
+        paragraphs: [
+          'Both iOS and Android store an independent Left/Right audio balance slider inside Accessibility settings. Even a tiny accidental nudge shifts 20% or more loudness to one ear across every Bluetooth device paired to that phone.',
+          'Connect your earbuds, open the Stereo Left & Right Test tool at 40% volume, and trigger Left Only and Right Only. If moving the tool balance slider corrects loudness cleanly, re-center your phone Accessibility slider and turn off Mono Audio.',
+        ],
+      },
+      {
+        heading: 'Inspecting and Cleaning Earbud Acoustic Mesh Safely',
+        paragraphs: [
+          'In-ear buds warm up inside ear canals during exercise, softening fine earwax that gradually seals the metallic nozzle mesh. Because high frequencies have tiny wavelengths, even a translucent wax film blocks crisp treble and makes that side sound hollow.',
+        ],
+        bullets: [
+          'Remove silicone or foam ear tips and wash only the rubber tips in mild warm soapy water; dry completely before reattaching.',
+          'Hold the earbud nozzle pointing downward and sweep gently across the metal mesh with a clean, dry soft-bristle brush.',
+          'Optionally play Gentle mode at moderate volume (with buds OUT of your ears) to shake dry specks free over tissue paper.',
+        ],
+      },
+      {
+        heading: 'Confirming Balanced Frequency Response',
+        paragraphs: [
+          'Re-seat the clean earbuds and run the Driver Sweep inside our Headphone & Earbud Tester below 50% volume. When both left and right images stay dead-center from bass into high treble, both drivers are matched properly.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'web-audio-speaker-testing-frequency-chart',
+    title: 'Speaker Frequency Response Guide: What 20 Hz to 20,000 Hz Means on Real Devices',
+    excerpt:
+      'Confused why 30 Hz bass sounds silent on a smartphone or why 18 kHz disappears on Bluetooth? Use this practical frequency map to benchmark any speaker accurately.',
+    category: 'Acoustic Science',
+    readTime: '6 min read',
+    publishedDate: 'December 27, 2026',
+    author: 'Fix My Speaker Editorial Team',
+    image: '/src/assets/images/hero_acoustic_water_1798127235994.jpg',
+    relatedToolSlug: 'tone-generator',
+    keyTakeaway:
+      'Healthy phones cleanly reproduce roughly 140 Hz to 15 kHz, laptops reach 90 Hz to 16 kHz, and only dedicated subwoofers or large over-ear headphones deliver true 20–50 Hz sub-bass.',
+    sections: [
+      {
+        heading: 'Why Small Speakers Cannot Physics-Cheat Sub-Bass',
+        paragraphs: [
+          'Reproducing a 30 Hz wave requires moving an enormous volume of air cleanly. A smartphone micro-speaker diaphragm spans roughly one centimeter wide and pushes less than a millimeter outward—physically incapable of pressurizing a room at 30 Hz.',
+          'When testing phones in our Bass Test or Tone Generator, hearing smooth warmth starting around 120–160 Hz is completely healthy. Manufacturers often simulate bass perceptually by boosting harmonic overtones between 160 Hz and 250 Hz.',
+        ],
+      },
+      {
+        heading: 'Practical Frequency Benchmarks Across Everyday Gear',
+        paragraphs: [
+          'Compare what your equipment should reproduce cleanly when running a steady sine sweep:',
+        ],
+        bullets: [
+          '20 – 60 Hz (Sub-Bass): Felt physically on powered home subwoofers, car audio systems, and good over-ear headphones; naturally inaudible on phone speakers.',
+          '60 – 250 Hz (Upper Bass & Water Eject Band): Primary excursion zone for portable Bluetooth speakers (60–120 Hz) and phone water-ejection resonance (145–185 Hz).',
+          '250 Hz – 4,000 Hz (Vocals & Clarity): Core speech, ringtones, and notification chimes. Muffled audio here points immediately toward trapped water or packed pocket lint.',
+          '4,000 – 20,000 Hz (Treble & Air): Cymbals, crisp consonants, and spatial sparkle. Bluetooth SBC compression and dust buildup reduce response noticeably above 13–15 kHz.',
+        ],
+      },
+      {
+        heading: 'Running a Controlled Calibration Sweep',
+        paragraphs: [
+          'Open the Frequency Tone Generator at 35% volume on Sine mode and sweep upward slowly from 100 Hz to 10,000 Hz. Any sudden buzz or volume drop inside the 300–3,000 Hz vocal core indicates physical debris, moisture, or enclosure looseness worth investigating immediately.',
+        ],
+      },
+    ],
+  },
 ];

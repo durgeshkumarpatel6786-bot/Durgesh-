@@ -33,6 +33,17 @@ export type ToolSlug =
   | 'mic-test'
   | 'hearing-test';
 
+export interface ToolDiagnosticCase {
+  symptom: string;
+  cause: string;
+  action: string;
+}
+
+export interface ToolQuickFaq {
+  question: string;
+  answer: string;
+}
+
 export interface ToolDefinition {
   slug: ToolSlug;
   name: string;
@@ -44,6 +55,10 @@ export interface ToolDefinition {
   featured?: boolean;
   steps: string[];
   tips: string[];
+  scienceTitle: string;
+  scienceParagraphs: string[];
+  diagnostics: ToolDiagnosticCase[];
+  faqs: ToolQuickFaq[];
 }
 
 export interface GuideArticle {

@@ -276,6 +276,79 @@ export const HomePage: React.FC<HomePageProps> = ({
         </div>
       </section>
 
+      {/* Device Compatibility & Frequency Reference */}
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 pb-16">
+        <div className="rounded-2xl bg-white dark:bg-[#0F172A] border border-slate-200 dark:border-slate-800 p-6 sm:p-10">
+          <div className="max-w-3xl">
+            <p className="text-xs font-medium text-[#0B57D0] dark:text-[#60A5FA] mb-2">
+              Device compatibility & acoustic reference
+            </p>
+            <h2 className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
+              Recommended settings by device type
+            </h2>
+            <p className="mt-2.5 text-sm sm:text-base leading-relaxed text-slate-600 dark:text-slate-300">
+              Different speaker enclosures resonate at slightly different frequencies. Use this
+              quick reference to pick the safest volume, angle, and frequency mode for your device.
+            </p>
+          </div>
+
+          <div className="mt-7 overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
+            <table className="w-full text-left text-sm">
+              <thead className="bg-slate-50 dark:bg-slate-900/60 border-b border-slate-200 dark:border-slate-800 text-xs text-slate-500 dark:text-slate-400">
+                <tr>
+                  <th className="py-3.5 px-4 font-semibold">Device</th>
+                  <th className="py-3.5 px-4 font-semibold">Best Cleaning Mode</th>
+                  <th className="py-3.5 px-4 font-semibold">Recommended Volume</th>
+                  <th className="py-3.5 px-4 font-semibold">Key Placement Tip</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100 dark:divide-slate-800 text-slate-700 dark:text-slate-300">
+                <tr>
+                  <td className="py-3.5 px-4 font-medium text-slate-900 dark:text-white">
+                    iPhone & Android Phones
+                  </td>
+                  <td className="py-3.5 px-4 font-mono text-xs">Standard 165 Hz / Deep Clean</td>
+                  <td className="py-3.5 px-4 font-mono tabular-nums text-xs">85 – 100% (Max Boost)</td>
+                  <td className="py-3.5 px-4">
+                    Turn off Silent switch, remove case, tilt bottom grille down over tissue.
+                  </td>
+                </tr>
+                <tr>
+                  <td className="py-3.5 px-4 font-medium text-slate-900 dark:text-white">
+                    Smartwatches & Trackers
+                  </td>
+                  <td className="py-3.5 px-4 font-mono text-xs">Gentle 195 Hz</td>
+                  <td className="py-3.5 px-4 font-mono tabular-nums text-xs">70 – 85%</td>
+                  <td className="py-3.5 px-4">
+                    Point watch speaker vent downward; wipe mist after every 25s burst.
+                  </td>
+                </tr>
+                <tr>
+                  <td className="py-3.5 px-4 font-medium text-slate-900 dark:text-white">
+                    Tablets & Laptops
+                  </td>
+                  <td className="py-3.5 px-4 font-mono text-xs">Dust Sweep / Standard</td>
+                  <td className="py-3.5 px-4 font-mono tabular-nums text-xs">65 – 85%</td>
+                  <td className="py-3.5 px-4">
+                    Only run after liquid spills are fully powered down and externally dry.
+                  </td>
+                </tr>
+                <tr>
+                  <td className="py-3.5 px-4 font-medium text-slate-900 dark:text-white">
+                    Bluetooth Earbuds & AirPods
+                  </td>
+                  <td className="py-3.5 px-4 font-mono text-xs">Gentle / Headphone Test</td>
+                  <td className="py-3.5 px-4 font-mono tabular-nums text-xs">45 – 65% (Out of ears)</td>
+                  <td className="py-3.5 px-4">
+                    Always remove buds from ears before ejecting moisture or sweeping dust.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
       {/* Featured Editorial Guides */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 py-10">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">

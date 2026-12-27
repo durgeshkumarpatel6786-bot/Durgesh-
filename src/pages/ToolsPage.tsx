@@ -99,6 +99,56 @@ export const ToolsPage: React.FC<ToolsPageProps> = ({
         ))}
       </div>
 
+      {/* Quick Symptom-to-Tool Selector */}
+      <section className="mt-14 p-6 sm:p-8 rounded-2xl bg-white dark:bg-[#0F172A] border border-slate-200 dark:border-slate-800">
+        <h2 className="font-display text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
+          Not sure which tool to run first?
+        </h2>
+        <p className="text-sm text-slate-600 dark:text-slate-300 mt-1.5 max-w-2xl">
+          Match what happened to your device with the right acoustic test below for faster, safer
+          troubleshooting.
+        </p>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6 text-sm">
+          {[
+            {
+              problem: 'Dropped in water, rain, or shower steam',
+              solution: 'Start with Water Eject Sound (165 Hz), then verify clarity with Speaker Check.',
+              slug: 'water-eject' as const,
+            },
+            {
+              problem: 'Phone call earpiece sounds quiet or dusty',
+              solution: 'Run Dust & Lint Cleaner pointing downward, then brush outside gently dry.',
+              slug: 'dust-cleaner' as const,
+            },
+            {
+              problem: 'One earbud or laptop side sounds quieter',
+              solution: 'Use Stereo Left & Right Test or Headphone Tester to isolate mesh or balance.',
+              slug: 'stereo-test' as const,
+            },
+            {
+              problem: 'Callers say your voice sounds muffled or distant',
+              solution: 'Check live decibels and local playback using the Microphone Input Tester.',
+              slug: 'mic-test' as const,
+            },
+          ].map((item) => (
+            <a
+              key={item.problem}
+              href={buildPath({ page: 'tool', slug: item.slug })}
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate({ page: 'tool', slug: item.slug });
+              }}
+              className="p-4 rounded-xl bg-slate-50/70 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 hover:border-[#0B57D0]/50 transition-colors"
+            >
+              <p className="font-semibold text-slate-900 dark:text-white">{item.problem}</p>
+              <p className="text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">
+                {item.solution}
+              </p>
+            </a>
+          ))}
+        </div>
+      </section>
+
       {/* Recent Local Session History */}
       <section className="mt-16 pt-10 border-t border-slate-200 dark:border-slate-800">
         <div className="flex items-center justify-between gap-4 mb-5">
