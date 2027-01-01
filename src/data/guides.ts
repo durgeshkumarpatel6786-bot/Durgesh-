@@ -423,4 +423,165 @@ export const GUIDES: GuideArticle[] = [
       },
     ],
   },
+  {
+    slug: 'iphone-water-eject-shortcut-vs-web-tool',
+    title: 'iPhone Speaker Cleaner & Water Eject: Browser Tool vs. Siri Shortcut Guide',
+    excerpt:
+      'Compare how browser-based 165 Hz water ejection stacks up against the Apple Water Eject shortcut on iPhone, plus exact Silent Switch and earpiece tips for iOS.',
+    category: 'Device Guides',
+    readTime: '6 min read',
+    publishedDate: 'December 28, 2026',
+    author: 'Fix My Speaker Editorial Team',
+    image: '/src/assets/images/hero_acoustic_water_1798127235994.jpg',
+    relatedToolSlug: 'water-eject',
+    keyTakeaway:
+      'On iPhone, always switch off the side Silent button before pressing Play so Safari outputs full acoustic excursion through the bottom grille and top earpiece.',
+    sections: [
+      {
+        heading: 'Why Browser Water Ejection Beats Installing Random App Store Cleaners',
+        paragraphs: [
+          'Whenever an iPhone falls near water, many App Store cleaner apps display full-screen paywalls or monthly subscriptions before playing a single tone. Running calibrated 165 Hz sound directly inside Safari using our Water Eject tool requires zero downloads, costs nothing, and starts in two taps.',
+          'Unlike static shortcut audio clips locked to one short loop, interactive browser controls let you pick Standard (165 Hz), Gentle (195 Hz), Deep Clean sweeps, or Pulse Burst transitions with adjustable 15 to 60 second cycles and Loudness Boost.',
+        ],
+      },
+      {
+        heading: 'Three Essential iPhone Checks Before Running Any Sound',
+        paragraphs: [
+          'iOS routes and mutes web audio differently from regular phone calls. Follow these three quick settings checks:',
+        ],
+        bullets: [
+          'Flip the Ring/Silent switch off (no orange stripe visible) or disable Silent Mode in Control Center so Safari outputs sound.',
+          'Disconnect AirPods or car Bluetooth temporarily so waves drive the wet internal iPhone speakers.',
+          'Remember that along the bottom edge of modern iPhones, one side grille houses the speaker while the opposite grille hides the primary microphone—tilt both edges downward and avoid poking pins into either slot.',
+        ],
+      },
+      {
+        heading: 'Checking Both iPhone Stereo Channels Afterward',
+        paragraphs: [
+          'Once droplets clear from the bottom speaker and top earpiece, run the Stereo Left & Right Test to confirm crisp stereo balance, and wait for any iOS "Liquid Detected in USB-C / Lightning Connector" alert to clear naturally before plugging in power.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'samsung-xiaomi-redmi-clear-speaker-sound',
+    title: 'Samsung, Xiaomi, Redmi & OnePlus Speaker Cleaner: Built-In Feature vs. 165 Hz Sweep',
+    excerpt:
+      'Find where MIUI/HyperOS hides the built-in Clear Speaker switch, why Samsung Galaxy and OnePlus phones need browser sweeps, and how to clear dual grilles properly.',
+    category: 'Device Guides',
+    readTime: '6 min read',
+    publishedDate: 'December 29, 2026',
+    author: 'Fix My Speaker Editorial Team',
+    image: '/src/assets/images/guide_dust_cleaning_1798127238650.jpg',
+    relatedToolSlug: 'dust-cleaner',
+    keyTakeaway:
+      'Xiaomi and Redmi offer a 30-second MIUI Clear Speaker utility in Additional Settings, while Samsung Galaxy, Pixel, and OnePlus users get deeper multi-frequency dust and water ejection straight from the browser.',
+    sections: [
+      {
+        heading: 'Built-In Clear Speaker on Xiaomi, Redmi & Poco Phones',
+        paragraphs: [
+          'If you carry a Xiaomi, Redmi, or Poco smartphone running MIUI or HyperOS, open Settings → Additional Settings → Clear Speaker to trigger a preset 30-second audio tone. While convenient for light lint, that single fixed cycle sometimes stops before persistent water beads release.',
+          'Combining Xiaomi built-in playback with our Deep Clean or Dust & Lint Cleaner (110–480 Hz) lets you target both lower moisture droplets and higher-frequency pocket dust across repeated controlled passes.',
+        ],
+      },
+      {
+        heading: 'Clearing Samsung Galaxy, Google Pixel & OnePlus Stereo Speakers',
+        paragraphs: [
+          'Samsung Galaxy, Google Pixel, and OnePlus phones do not include a built-in acoustic cleaner toggle inside Android settings. Instead, opening a calibrated Web Audio generator gives immediate control over volume, boost level, and cycle length.',
+        ],
+        bullets: [
+          'Turn off Dolby Atmos or third-party bass equalizers temporarily so pure 165 Hz sine excursion runs cleanly.',
+          'For dual-speaker Galaxy and OnePlus phones, run one 30-second cycle tilted bottom-down, then flip and tilt the top earpiece edge downward.',
+          'Finish with a gentle stroke from a dry soft-bristle brush across the bottom grille to lift loosened dust fibers.',
+        ],
+      },
+      {
+        heading: 'Verifying Voice Clarity and Moisture Reset',
+        paragraphs: [
+          'If Samsung displays a moisture warning inside the USB-C port, keep cables unplugged, dry the frame with room-temperature airflow, run two short Water Eject cycles, and confirm clear output with the Volume & Clarity Check chime.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'fix-crackling-or-scattered-speaker-sound',
+    title: 'How to Fix Crackling, Distorted, or Scattered Phone Speaker Sound Step by Step',
+    excerpt:
+      'Voices breaking up, scattered buzzing during videos, or fuzzy distortion? Use targeted frequency sweeps and balance checks to fix software or debris-related distortion.',
+    category: 'Diagnostics',
+    readTime: '6 min read',
+    publishedDate: 'December 30, 2026',
+    author: 'Fix My Speaker Editorial Team',
+    image: '/src/assets/images/guide_studio_audio_1798127236136.jpg',
+    relatedToolSlug: 'tone-generator',
+    keyTakeaway:
+      'Scattered or crackling speaker audio often stems from trapped dust specks, loose cases, Bluetooth codec glitches, or residual moisture—all testable in under three minutes.',
+    sections: [
+      {
+        heading: 'Why Sound Turns Crackly or Scattered Suddenly',
+        paragraphs: [
+          'When phone audio suddenly turns fuzzy, metallic, or scattered during calls and reels, users often jump straight to replacing hardware. In reality, three everyday culprits create identical symptoms: fine magnetic dust clinging to the speaker diaphragm, lingering moisture droplets inside the mesh, or an accessory case edge rattling sympathetically.',
+          'Running a smooth single-frequency tone makes separating temporary debris from permanent driver damage effortless compared to listening to complex music.',
+        ],
+      },
+      {
+        heading: 'Four-Step Diagnostic Routine to Isolate Distortion',
+        paragraphs: [
+          'Walk through these steps at 50% volume before visiting a repair shop:',
+        ],
+        bullets: [
+          'Remove the protective case: Tight camera rings and bumper lips rattle at 200–400 Hz, mimicking a broken speaker.',
+          'Run Dust & Lint Cleaner pointing downward: Shakes loose gritty dust specks sitting against the cone surround.',
+          'Sweep slowly from 100 Hz to 2,000 Hz in the Tone Generator (Sine mode): Check whether buzzing happens at one exact pitch (debris/case vibration) or scrapes continuously across every frequency (worn coil).',
+          'Test wired headphones: If distortion also appears inside headphones, reboot the phone or clear problematic media/equalizer apps.',
+        ],
+      },
+      {
+        heading: 'When Replacement Is Genuinely Needed',
+        paragraphs: [
+          'If pure sine waves still scrape harshly across medium volume after ejecting moisture, removing the case, and brushing dust dry, the internal speaker coil or polymer membrane has likely fatigued and can be replaced cleanly at an authorized service center.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'how-to-assess-speaker-bass-and-clarity',
+    title: 'How to Check My Speaker Quality & Assess Bass Response Without Special Gear',
+    excerpt:
+      'Follow a practical 5-minute speaker inspection routine using stepped 20–250 Hz bass tests, pink noise clarity checks, and stereo panning—zero lab equipment required.',
+    category: 'Diagnostics',
+    readTime: '6 min read',
+    publishedDate: 'December 31, 2026',
+    author: 'Fix My Speaker Editorial Team',
+    image: '/src/assets/images/guide_studio_audio_1798127236136.jpg',
+    relatedToolSlug: 'bass-test',
+    keyTakeaway:
+      'Combine stepped bass checks (250 Hz down to 40 Hz), balanced pink noise, and Left/Right stereo separation to assess any phone, laptop, or Bluetooth speaker objectively.',
+    sections: [
+      {
+        heading: 'Assessing Low-Frequency Bass & Cabinet Rattles',
+        paragraphs: [
+          'Whether you just bought a new Bluetooth speaker, repaired a laptop, or want to check your phone after drying, structured bass testing exposes hidden weak spots quickly. Instead of relying on bass-heavy songs that vary wildly in mastering, step cleanly through fixed frequencies in our Bass & Subwoofer Test.',
+          'Place portable speakers on a solid wooden table away from loose coins or pens. Start around 100 Hz and step down to 80 Hz, 60 Hz, and 40 Hz. Listen for smooth, steady warmth without port air chuffing or loose plastic chatter.',
+        ],
+      },
+      {
+        heading: 'Evaluating Midrange Speech Clarity and Treble Air',
+        paragraphs: [
+          'Once bass stability looks clean, run these three companion checks:',
+        ],
+        bullets: [
+          'Volume & Clarity Check (Pink Noise + Harmonic Chime): Verifies whether vocals and chimes project smoothly without a veiled, muffled blanket.',
+          'Stereo Left & Right Test: Confirms both drivers match closely in perceived loudness and phase.',
+          'Audible Frequency Check (500 Hz – 18 kHz): Checks high-frequency tweeter openness above 10 kHz.',
+        ],
+      },
+      {
+        heading: 'Setting Realistic Expectations by Speaker Size',
+        paragraphs: [
+          'Remember that compact phone drivers naturally roll off below 120–140 Hz, laptops taper around 80–100 Hz, and only powered subwoofers or large over-ear headphones deliver full impact down to 30 Hz. Clean, buzz-free output within your device physical band means your speaker is performing at its best.',
+        ],
+      },
+    ],
+  },
 ];

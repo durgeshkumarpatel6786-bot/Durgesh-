@@ -372,7 +372,7 @@ export const HomePage: React.FC<HomePageProps> = ({
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {GUIDES.slice(0, 3).map((guide) => (
+          {GUIDES.slice(0, 6).map((guide) => (
             <a
               key={guide.slug}
               href={buildPath({ page: 'guide', slug: guide.slug })}

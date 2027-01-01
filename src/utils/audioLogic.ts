@@ -270,31 +270,71 @@ export function getPageMeta(route: RoutePath): { title: string; description: str
   switch (route.page) {
     case 'home':
       return {
-        title: 'Phone Speaker Cleaner — Fix My Speaker & Water Eject',
+        title: 'Phone Speaker Cleaner — Fix My Speaker, Water Eject & Dust Cleaner',
         description:
-          'Remove water and dust from phone speakers with calibrated 165 Hz water eject sounds, tone generator, stereo test, and practical troubleshooting guides.',
+          'Clean wet or dusty phone speakers free in seconds. Play 165 Hz water eject sound, remove dust & lint, check my speaker stereo balance, and run bass & mic tests.',
       };
     case 'tools':
       return {
-        title: 'All Speaker Tools — Phone Speaker Cleaner',
+        title: 'All 9 Speaker Cleaner & Audio Test Tools — Phone Speaker Cleaner',
         description:
-          'Explore 9 free browser-based speaker utilities: water eject, dust cleaner, stereo test, frequency tone generator, bass test, headphone check, and microphone tester.',
+          'Use free browser tools to eject water, clean dust, test left/right stereo speakers, assess bass response, generate frequencies, and inspect microphone clarity.',
       };
     case 'tool': {
-      const label = route.slug
-        .split('-')
-        .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
-        .join(' ');
-      return {
-        title: `${label} — Phone Speaker Cleaner`,
-        description: `Run the free browser-based ${label.toLowerCase()} tool on Phone Speaker Cleaner (Fix My Speaker) with real-time waveform feedback and safe volume guidance.`,
-      };
+      switch (route.slug) {
+        case 'water-eject':
+          return {
+            title: 'Water Eject Sound (165 Hz) — Water Speaker Test & Cleaner',
+            description:
+              'Play loud 165 Hz water eject waves to push trapped water out of iPhone, Android, and smartwatch speaker grilles safely in seconds.',
+          };
+        case 'dust-cleaner':
+          return {
+            title: 'Speaker Dust Cleaner Sound — Remove Pocket Lint & Dust',
+            description:
+              'Play a calibrated 110–480 Hz dust cleaner sound sweep to shake dry pocket lint, dust, and debris out of muffled phone speaker grilles.',
+          };
+        case 'stereo-test':
+          return {
+            title: 'Stereo Left & Right Speaker Test — Check Channel Balance',
+            description:
+              'Test left and right speakers independently with stereo panning, chimes, and pink noise to detect muffled sides or reversed audio.',
+          };
+        case 'tone-generator':
+          return {
+            title: 'Frequency Tone Generator (20–20,000 Hz) — Sine & Sweep Tester',
+            description:
+              'Generate clean sine, square, triangle, and sawtooth frequencies from 20 Hz to 20,000 Hz to fix scattered buzz and inspect speaker tuning.',
+          };
+        case 'bass-test':
+          return {
+            title: 'Bass & Subwoofer Test (20–250 Hz) — Assess Bass Quality',
+            description:
+              'Assess speaker and subwoofer bass response from 20 Hz to 250 Hz with stepped frequency presets and smooth rattle-detection sweeps.',
+          };
+        case 'speaker-test':
+          return {
+            title: 'Check My Speaker — Volume, Clarity & Noise Sound Test',
+            description:
+              'Check my speaker clarity and loudness with pink noise, white noise, brown noise, and harmonic chimes after water ejection or dust cleaning.',
+          };
+        default: {
+          const label = route.slug
+            .split('-')
+            .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+            .join(' ');
+          return {
+            title: `${label} — Phone Speaker Cleaner`,
+            description: `Run the free browser-based ${label.toLowerCase()} tool on Phone Speaker Cleaner (Fix My Speaker) with real-time waveform feedback and safe volume guidance.`,
+          };
+        }
+      }
     }
     case 'guides':
       return {
-        title: 'Audio & Water Damage Guides — Phone Speaker Cleaner',
+        title: 'Speaker Care, Water Rescue & Audio Guides — Phone Speaker Cleaner',
         description:
-          'Original, practical guides covering water ejection physics, emergency drying steps, dust cleaning, diagnosing blown speakers, and laptop care.',
+          'Step-by-step original guides on water ejection, Xiaomi/Samsung/iPhone speaker cleaning, fixing crackling or scattered audio, and testing bass.',
       };
     case 'guide': {
       const label = route.slug
